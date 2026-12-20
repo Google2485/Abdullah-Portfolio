@@ -1,0 +1,327 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Abdullah Al Fahim - Creative Full Stack Software Developer">
+    <title>Abdullah Al Fahim | Creative Developer</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body>
+    <div id="spotlight-overlay" aria-hidden="true"></div>
+
+    <div class="loader" id="loader">
+        <div class="loader-content">
+            <span class="loader-logo">AF<span>.</span></span>
+            <div class="loader-line"><span></span></div>
+            <p>CRAFTING DIGITAL EXPERIENCES</p>
+        </div>
+    </div>
+
+    <div class="cursor-dot"></div>
+    <div class="cursor-outline"></div>
+
+    <div class="noise-overlay"></div>
+    <div class="page-glow"></div>
+
+    <header class="navbar">
+        <a href="#home" class="logo">AF<span>.</span></a>
+
+        <nav class="nav-links">
+            <a href="#home" class="nav-link active">Home</a>
+            <a href="#about" class="nav-link">About</a>
+            <a href="#skills" class="nav-link">Skills</a>
+            <a href="#projects" class="nav-link">Projects</a>
+            <a href="#contact" class="nav-link">Contact</a>
+        </nav>
+
+        <a href="#contact" class="nav-cta">
+            LET'S TALK <span>↗</span>
+        </a>
+
+        <button class="menu-toggle" id="menuToggle" aria-label="Open navigation">
+            <span></span><span></span>
+        </button>
+    </header>
+
+    <main>
+        <section class="hero" id="home">
+            <div class="hero-grid"></div>
+            <canvas id="particleCanvas" aria-hidden="true"></canvas>
+
+            <div class="hero-content">
+                <div class="hero-intro reveal">
+                    <span class="status-dot"></span>
+                    AVAILABLE FOR NEW OPPORTUNITIES
+                </div>
+
+                <p class="hero-overline reveal">HELLO, I'M ABDULLAH AL FAHIM</p>
+
+                <h1 class="hero-title">
+                    <span class="title-line">I BUILD</span>
+                    <span class="title-line title-outline">DIGITAL</span>
+                    <span class="title-line">EXPERIENCES<span class="accent">.</span></span>
+                </h1>
+
+                <div class="hero-bottom reveal">
+                    <p class="hero-description">
+                        Full Stack Software Developer crafting immersive,
+                        thoughtful and high-performance digital experiences.
+                    </p>
+
+                    <a href="#projects" class="circle-link" aria-label="Explore projects">
+                        <span>↘</span>
+                    </a>
+                </div>
+            </div>
+
+            <div class="hero-visual">
+                <div class="orbit orbit-one"></div>
+                <div class="orbit orbit-two"></div>
+                <div class="orbit orbit-three"></div>
+
+                <div class="visual-core">
+                    <div class="core-inner">
+                        <span>AF</span>
+                    </div>
+                </div>
+
+                <div class="floating-tag tag-one">PYTHON</div>
+                <div class="floating-tag tag-two">DJANGO</div>
+                <div class="floating-tag tag-three">FLUTTER</div>
+                <div class="floating-tag tag-four">CREATIVE CODE</div>
+
+                <div class="visual-coordinate">23°48' N / 90°24' E</div>
+            </div>
+
+            <div class="hero-footer">
+                <span>SCROLL TO EXPLORE</span>
+                <span class="scroll-line"></span>
+                <span>BASED IN BANGLADESH</span>
+            </div>
+        </section>
+
+        <section class="about section" id="about">
+            <div class="section-label reveal">
+                <span>01 / ABOUT ME</span>
+                <span class="label-line"></span>
+            </div>
+
+            <div class="about-content">
+                <h2 class="section-heading reveal">
+                    NOT JUST CODE.<br>
+                    <span class="muted-text">I CREATE</span>
+                    <span class="accent">IMPACT.</span>
+                </h2>
+
+                <div class="about-description reveal">
+                    <p>
+                        I'm Abdullah Al Fahim, a Full Stack Software Developer
+                        passionate about building modern applications and
+                        meaningful digital experiences.
+                    </p>
+                    <p>
+                        I enjoy turning complex problems into simple,
+                        beautiful and intuitive solutions — from backend
+                        architecture to interactive frontend experiences.
+                    </p>
+                    <a href="#contact" class="text-link">MORE ABOUT ME <span>↗</span></a>
+                </div>
+            </div>
+
+            <div class="about-stats">
+                <div class="stat-item reveal">
+                    <span class="stat-number">02<span>+</span></span>
+                    <span class="stat-label">FEATURED PROJECTS</span>
+                </div>
+                <div class="stat-item reveal">
+                    <span class="stat-number">∞</span>
+                    <span class="stat-label">IDEAS TO BUILD</span>
+                </div>
+                <div class="stat-item reveal">
+                    <span class="stat-number">100<span>%</span></span>
+                    <span class="stat-label">PASSION FOR CODE</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="skills section" id="skills">
+            <div class="section-label reveal">
+                <span>02 / MY EXPERTISE</span>
+                <span class="label-line"></span>
+            </div>
+
+            <h2 class="section-heading reveal">
+                TOOLS OF<br><span class="muted-text">THE TRADE.</span>
+            </h2>
+
+            <div class="skills-grid">
+                <div class="skill-card reveal">
+                    <span class="skill-index">01</span>
+                    <span class="skill-symbol">⌘</span>
+                    <h3>Frontend Development</h3>
+                    <p>HTML · CSS · JavaScript · Flutter</p>
+                </div>
+                <div class="skill-card reveal">
+                    <span class="skill-index">02</span>
+                    <span class="skill-symbol">⌬</span>
+                    <h3>Backend Development</h3>
+                    <p>Python · Django · PHP · REST API</p>
+                </div>
+                <div class="skill-card reveal">
+                    <span class="skill-index">03</span>
+                    <span class="skill-symbol">◈</span>
+                    <h3>Database & Tools</h3>
+                    <p>MySQL · SQLite · Git · GitHub</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="projects section" id="projects">
+            <div class="section-label reveal">
+                <span>03 / SELECTED WORK</span>
+                <span class="label-line"></span>
+            </div>
+
+            <div class="projects-heading">
+                <h2 class="section-heading reveal">
+                    THINGS I'VE<br><span class="muted-text">BROUGHT TO LIFE.</span>
+                </h2>
+                <span class="project-count reveal">[ 02 PROJECTS ]</span>
+            </div>
+
+            <div class="project-list">
+                <article class="project-card reveal">
+                    <div class="project-number">01</div>
+                    <div class="project-info">
+                        <span class="project-type">EDUCATION MANAGEMENT SYSTEM</span>
+                        <h3>EduManage<span>↗</span></h3>
+
+                        <p class="project-summary">
+                            A complete education management solution designed to
+                            simplify student records, academic activities,
+                            attendance and fee management in one platform.
+                        </p>
+
+                        <div class="project-details">
+                            <div class="project-detail-group">
+                                <span class="project-detail-label">CORE FEATURES</span>
+                                <ul class="project-feature-list">
+                                    <li>Student Information Management</li>
+                                    <li>Daily Attendance Tracking</li>
+                                    <li>Exam Results & Grade Management</li>
+                                    <li>Fees & Payment Records</li>
+                                    <li>Course & Academic Management</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="project-tech">
+                            <span>FLUTTER</span>
+                            <span>PHP</span>
+                            <span>MYSQL</span>
+                        </div>
+                    </div>
+                    <div class="project-art art-one">
+                        <div class="art-window">
+                            <div class="art-window-top"><i></i><i></i><i></i></div>
+                            <div class="art-dashboard">
+                                <div class="art-sidebar"></div>
+                                <div class="art-content">
+                                    <div class="art-block"></div>
+                                    <div class="art-cards"><i></i><i></i><i></i></div>
+                                    <div class="art-chart"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project-card reveal">
+                    <div class="project-number">02</div>
+                    <div class="project-info">
+                        <span class="project-type">WEATHER APPLICATION</span>
+                        <h3>Weatherly<span>↗</span></h3>
+
+                        <p class="project-summary">
+                            A modern weather application designed to provide
+                            weather information through city search and
+                            visually engaging weather displays.
+                        </p>
+
+                        <div class="project-details">
+                            <div class="project-detail-group">
+                                <span class="project-detail-label">CORE FEATURES</span>
+                                <ul class="project-feature-list">
+                                    <li>City-Based Weather Search</li>
+                                    <li>Current Weather Information</li>
+                                    <li>Temperature & Weather Conditions</li>
+                                    <li>Weather Forecast</li>
+                                    <li>Dynamic Weather Visualization</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="project-tech">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JAVASCRIPT</span>
+                            <span>PHP</span>
+                        </div>
+                    </div>
+                    <div class="project-art art-two">
+                        <div class="weather-sun"></div>
+                        <div class="weather-cloud cloud-one"></div>
+                        <div class="weather-cloud cloud-two"></div>
+                        <div class="weather-degree">24°</div>
+                        <div class="weather-caption">DHAKA · PARTLY CLOUDY</div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="contact section" id="contact">
+            <div class="section-label reveal">
+                <span>04 / GET IN TOUCH</span>
+                <span class="label-line"></span>
+            </div>
+
+            <div class="contact-content">
+                <p class="contact-overline reveal">HAVE A PROJECT IN MIND?</p>
+                <h2 class="contact-heading reveal">
+                    LET'S MAKE<br>
+                    <span class="muted-text">SOMETHING</span><br>
+                    <span class="accent">GREAT.</span>
+                </h2>
+
+                <a href="mailto:fahim202085@gmail.com" class="contact-email reveal">
+                    fahim202085@gmail.com <span>↗</span>
+                </a>
+            </div>
+
+            <div class="contact-bottom">
+                <span>HAVE AN IDEA? LET'S TALK.</span>
+                <a href="mailto:fahim202085@gmail.com">SEND AN EMAIL ↗</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <a href="#home" class="logo">AF<span>.</span></a>
+        <p>DESIGNED & BUILT BY ABDULLAH AL FAHIM</p>
+        <span>© 2026 ALL RIGHTS RESERVED</span>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/ScrollTrigger.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/lenis@1.3.17/dist/lenis.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="{% static 'js/app.js' %}"></script>
+</body>
+</html>
