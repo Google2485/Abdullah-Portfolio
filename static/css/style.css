@@ -2188,3 +2188,49 @@ body.spotlight-active #spotlight-overlay {
         font-size: 11px;
     }
 }
+
+
+/* PROJECT SOURCE CODE LINKS */
+
+.project-source-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    width: fit-content;
+    margin-top: 25px;
+    padding: 12px 17px;
+    border: 1px solid rgba(180, 130, 255, .35);
+    color: #d8c0ff;
+    background: rgba(127, 68, 211, .08);
+    font: 9px 'DM Mono', monospace;
+    letter-spacing: 1.3px;
+    text-decoration: none;
+    transition:
+        color .3s ease,
+        background .3s ease,
+        border-color .3s ease,
+        transform .3s ease;
+}
+
+.project-source-link span {
+    color: var(--purple-light);
+    transition: transform .3s ease;
+}
+
+.project-source-link:hover {
+    color: #fff;
+    background: rgba(127, 68, 211, .2);
+    border-color: var(--purple-light);
+    transform: translateY(-3px);
+}
+
+.project-source-link:hover span {
+    transform: translate(3px, -3px);
+}
+
+@media (max-width: 480px) {
+    .project-source-link {
+        margin-top: 20px;
+        padding: 11px 14px;
+    }
+}
